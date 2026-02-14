@@ -11,6 +11,10 @@ Inspired by custom tool systems like those used in popular SMP servers, this plu
 
 **Menu:**
 - The command `/amethysttools` opens a menu allowing you to access the tools.
+<img width="683" height="357" alt="2026-02-15_01 45 29" src="https://github.com/user-attachments/assets/37782bac-066f-45ce-8f95-4b8d997e738a" />
+<img width="683" height="357" alt="2026-02-15_01 45 36" src="https://github.com/user-attachments/assets/e9c9c65f-7045-4d74-81c8-5a7bcc478732" />
+<img width="683" height="357" alt="2026-02-15_01 46 21" src="https://github.com/user-attachments/assets/f678874e-f834-4bfe-bc9f-9fab72010075" />
+
 
 **✨ Features**
 - ⛏️ 3x3 Area Mining
